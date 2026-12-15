@@ -9,7 +9,7 @@
 
 **Idioma / Language:** [🇦🇷 Español](#español) · [🇬🇧 English](#english)
 
-> El PDF imprimible está en [`informe.pdf`](informe.pdf). La app interactiva, en [`app/`](app/).
+> El PDF imprimible está en [`informe.pdf`](informe.pdf). La app interactiva, en [`app/`](app/). El guion de la exposición (bilingüe), en [`presentacion/`](presentacion/README.md).
 
 ---
 
