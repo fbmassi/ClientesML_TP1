@@ -4,7 +4,7 @@ Guion de la exposición oral, diapositiva por diapositiva. **Duración objetivo:
 
 **Idioma / Language:** [🇦🇷 Español](#español) · [🇬🇧 English (B2)](#english-b2)
 
-> Este archivo es el guion de la exposición. El informe completo (bilingüe) está en [`informe_bilingue.md`](informe_bilingue.md) y [`informe.pdf`](informe.pdf); la app interactiva en [`app/`](app/).
+> Este archivo es el guion de la exposición. El **informe final** está en [`entregables/`](entregables/) (Word y PDF). La guía del proyecto y la reproducción, en [`README_proyecto.md`](README_proyecto.md); la app interactiva en [`app/`](app/).
 
 ---
 
