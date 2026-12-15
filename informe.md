@@ -7,9 +7,9 @@
 - Parkinson, Christian Anibal
 
 **Equipo 8 — Integrantes:**
-- Massi, Franco — L.U.: 1156946
-- Nari, Agustin Ignacio — L.U.: 1165816
-- Vanore, Miqueas — L.U.: 1179980
+- Massi, Franco
+- Nari, Agustin Ignacio
+- Vanore, Miqueas
 
 *Resultados ejecutados el 21/10/2026. Confirmar fecha de entrega en WebCampus.*
 

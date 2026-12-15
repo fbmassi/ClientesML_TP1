@@ -1,7 +1,7 @@
 # Guía breve de defensa oral — TP1 Cliente
 
 **Materia:** Inteligencia Artificial — 2C — 2026 · **Profesor:** Parkinson, Christian Anibal
-**Equipo 8:** Massi, Franco (L.U. 1156946) · Nari, Agustin Ignacio (L.U. 1165816) · Vanore, Miqueas (L.U. 1179980)
+**Equipo 8:** Massi, Franco · Nari, Agustin Ignacio · Vanore, Miqueas
 
 ## Mensaje de apertura (30 segundos)
 

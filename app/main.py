@@ -38,7 +38,7 @@ def entrenar(nombre_modelo, datos, usar_fe, serv, pago, contr):
 # ---------------- Carátula ----------------
 st.title("TP1 · Machine Learning — Churn de clientes")
 st.caption("Inteligencia Artificial · 2C 2026 · Prof. Parkinson · "
-           "Equipo 8: Massi (1156946), Nari (1165816), Vanore (1179980)")
+           "Equipo 8: Massi, Nari, Vanore")
 
 raw, datos = cargar()
 meta = carga.resumen_carga(raw)
