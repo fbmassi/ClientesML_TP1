@@ -260,7 +260,7 @@ Churn rate by tenure: **47.3%** (0–12 m) → 28.6% (13–24) → 20.2% (25–4
 
 **EDA conclusions:** (1) imbalance → measure with F1/recall; (2) drivers = Contract, tenure, InternetService, security/support, payment; (3) `gender`/`PhoneService` show weak bivariate association (not proven irrelevant); (4) tenure–TotalCharges collinearity; (5) a coherent churner profile → the problem is learnable.
 
-![Training EDA](resultados/eda.png)
+![Training EDA](resultados/eda_en.png)
 
 ## 5. Models and neural networks
 
@@ -273,7 +273,7 @@ Churn rate by tenure: **47.3%** (0–12 m) → 28.6% (13–24) → 20.2% (25–4
 
 Both MLPs: sigmoid output, cross-entropy, L2, Adam (lr 0.001), batch 64, up to 300 epochs. Trained via **backpropagation** (chain rule) + Adam.
 
-![Network loss curves](resultados/perdida_mlp.png)
+![Network loss curves](resultados/perdida_mlp_en.png)
 
 ## 6. Validation, results and comparison
 
@@ -302,8 +302,8 @@ Pre-test rule: **maximum mean CV F1-macro**.
 
 **Overfitting (train − CV gap of F1-macro):** Logistic 0.005 · RF 0.044 · MLP1 0.090 · MLP2 0.173. More capacity, larger gap, no gain outside training.
 
-![Validation and test](resultados/comparacion.png)
-![Confusion matrices](resultados/confusion.png)
+![Validation and test](resultados/comparacion_en.png)
+![Confusion matrices](resultados/confusion_en.png)
 
 Chosen model's matrix: **TN=926, FP=109, FN=165, TP=209** → detects 209 of 374 churners, with 109 false alarms. Both MLPs **did not converge** in 300 epochs.
 
